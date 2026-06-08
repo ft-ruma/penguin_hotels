@@ -225,7 +225,7 @@ export default function PenguinVillas() {
         {/* Locations Panel — bottom right */}
         <div className="h-panel" style={{position:"absolute",bottom:"60px",right:"48px",zIndex:3,background:"rgba(255,255,255,0.97)",backdropFilter:"blur(20px)",borderRadius:"22px",padding:"20px 24px",minWidth:"290px",boxShadow:"0 12px 40px rgba(0,0,0,0.18)"}}>
           <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:"16px"}}>
-            <span style={{fontSize:"14px",fontWeight:"700",color:DARK}}>Locations near us</span>
+            <span style={{fontSize:"14px",fontWeight:"700",color:DARK}}>Locations near me</span>
             <span style={{fontSize:"15px",color:Y,cursor:"pointer",fontWeight:"700"}}>→</span>
           </div>
           <div style={{display:"flex",alignItems:"center",gap:"14px"}}>
